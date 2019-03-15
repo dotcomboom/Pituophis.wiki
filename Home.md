@@ -17,8 +17,6 @@ A checkmark is a completed (or completed enough) article. Articles with a pencil
 
 ✏️ [Parsing menus](https://github.com/dotcomboom/Pituophis/wiki/Parsing-menus)
 ## Server articles
-_Note: Pituophis's serve() function is currently synchronous and can only handle one connection at a time._
-
 ✏️ [Hosting a server](https://github.com/dotcomboom/Pituophis/wiki/Hosting-a-server)
 
 ✏️ [Constructing menus](https://github.com/dotcomboom/Pituophis/wiki/Constructing-menus)
