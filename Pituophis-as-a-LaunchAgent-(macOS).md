@@ -5,7 +5,7 @@ You should put your server script somewhere accessible, for example in your home
 In the simplest form, it can be like this. Your publish directory will be the default `pub/`.
 ```
 import pituophis
-pituophis.serve(port=7070)
+pituophis.serve(host='127.0.0.1', port=7070)  # host should be set to whatever clients will connect to
 ```
 
 Notice the port set to `7070`. This is important, because in most cases you will need to run the script as root in order to host a server on ports below port 1024. We're hosting it on a higher port because then we can use macOS's built in firewall to reroute port 70 to port 7070.
